@@ -81,4 +81,3 @@ int main(void) {
     simular(p, n);
     return 0;
 }
-
